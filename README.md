@@ -2,7 +2,7 @@
 
 Reproduces how the [e2e](https://github.com/e2e-inc/e2e) Chromium engine (CDP, nightly) fails `fill`, `focus` and XPath locators on a page that replaces `window.Document`, as MooTools does.
 
-Issue: TBD
+Issue: [e2e-inc/e2e#3417](https://github.com/e2e-inc/e2e/issues/3417)
 
 ```bash
 npm install
