@@ -40,4 +40,4 @@ INVALID_LOCATOR: "//li" is not a selector the page can read: Cannot read propert
       Tests  6 failed | 3 passed (9)
 ```
 
-Checked with e2e 0.27.0-nightly-20261218142821 and @e2e-dev/web 0.18.0-nightly-20261218142821 on Node 26, Chromium 160. e2e 0.26.1 (Playwright Chromium) passes the same steps. Its API is older (`browser.goto`, `browser.locator`), so this repository pins the nightly.
+Checked with e2e 0.27.0-nightly-20261219031729 and @e2e-dev/web 0.18.0-nightly-20261219031729 on Node 26, Chromium 160. e2e 0.26.1 (Playwright Chromium) passes the same steps. Its API is older (`browser.goto`, `browser.locator`), so this repository pins the nightly.
